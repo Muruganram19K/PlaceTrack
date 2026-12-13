@@ -49,8 +49,8 @@ Open http://localhost:5173
 See [testing notes](docs/TESTING.md).
 
 ## Screenshots
-![Login](docs/screenshots/login.png)
-![Dashboard](docs/screenshots/dashboard.png)
+![Login](docs/screenshots/Login.png)
+![Dashboard](docs/screenshots/Dashboard.png)
 
 ## AI development experience
 Claude generated the starter code and UI design. My Code0 activities, checks and results are in [docs/CODE0_USAGE.md](docs/CODE0_USAGE.md).
