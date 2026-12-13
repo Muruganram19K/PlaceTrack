@@ -55,10 +55,7 @@ See [testing notes](docs/TESTING.md).
 ## AI development experience
 Claude generated the starter code and UI design. My Code0 activities, checks and results are in [docs/CODE0_USAGE.md](docs/CODE0_USAGE.md).
 
-### Tasks done with Code0
-1. TO FILL
-2. TO FILL
-3. TO FILL
+
 
 ## Known limitations
 - No password reset, reminders or pagination
