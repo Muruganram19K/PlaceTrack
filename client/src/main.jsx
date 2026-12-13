@@ -4,7 +4,6 @@ import { MotionConfig } from 'framer-motion';
 import Auth from './components/Auth.jsx';
 import Dashboard from './components/Dashboard.jsx';
 import './styles.css';
-import Background from './components/Background.jsx';
 
 function App() {
   const [user, setUser] = useState(() => JSON.parse(sessionStorage.getItem('user') || 'null'));
@@ -14,7 +13,6 @@ function App() {
   };
   return (
     <MotionConfig reducedMotion="user">
-      <Background />
       {user ? <Dashboard user={user} onLogout={() => save(null)} /> : <Auth onLogin={save} />}
     </MotionConfig>
   );
